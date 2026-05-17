@@ -1,0 +1,3590 @@
+[
+  {
+    "id": "s1",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Vos joueurs entrent timidement, l'adversaire récupère vite tous les ballons disputés. Le banc s'inquiète déjà.",
+    "choices": [
+      {
+        "text": "Hausser le bloc, presser haut",
+        "effect": "Reprend l'initiative, expose la défense.",
+        "bonus": 7
+      },
+      {
+        "text": "Discours rageur depuis la touche",
+        "effect": "Secouer l'équipe verbalement.",
+        "bonus": 6
+      },
+      {
+        "text": "Continuer le plan initial",
+        "effect": "Confiance dans les automatismes.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Votre meneur est marqué très haut, il ne touche pas un ballon dans son axe préférentiel.",
+    "choices": [
+      {
+        "text": "Le déplacer en faux 9",
+        "effect": "Casse leur marquage, déstabilise votre 9.",
+        "bonus": 8
+      },
+      {
+        "text": "Lui demander de décrocher",
+        "effect": "Crée de l'espace mais loin du but.",
+        "bonus": 5
+      },
+      {
+        "text": "Ne rien changer, attendre",
+        "effect": "Risque qu'il sorte du match.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s3",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Le terrain est lourd, les passes courtes s'enlisent. Vos relayeurs perdent ballon sur ballon.",
+    "choices": [
+      {
+        "text": "Jeu long systématique",
+        "effect": "Évite la pression, pari aérien.",
+        "bonus": 7
+      },
+      {
+        "text": "Patience, varier les zones",
+        "effect": "S'adapter progressivement.",
+        "bonus": 4
+      },
+      {
+        "text": "Imposer le jeu court quand même",
+        "effect": "Trop ambitieux dans ces conditions.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s4",
+    "state": "tied",
+    "phase": "early",
+    "situation": "L'arbitre semble laxiste sur les contacts, votre milieu défensif prend déjà deux coups sans sanction.",
+    "choices": [
+      {
+        "text": "Aller dans le combat avec eux",
+        "effect": "Rendre les coups, climat tendu.",
+        "bonus": 6
+      },
+      {
+        "text": "Demander aux joueurs de s'écarter",
+        "effect": "Éviter le piège physique.",
+        "bonus": 7
+      },
+      {
+        "text": "Plaintes constantes à l'arbitre",
+        "effect": "Énerve l'arbitre, contre-productif.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s5",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Votre latéral droit a déjà été dribblé deux fois par leur ailier. Il commence à reculer instinctivement.",
+    "choices": [
+      {
+        "text": "Lui envoyer un milieu en soutien",
+        "effect": "Double couverture, ouvre l'axe.",
+        "bonus": 7
+      },
+      {
+        "text": "L'encourager, lui dire de tenir",
+        "effect": "Pari sur le mental.",
+        "bonus": 3
+      },
+      {
+        "text": "Ne rien faire, il va se reprendre",
+        "effect": "Risque énorme de but rapide.",
+        "bonus": -5
+      }
+    ]
+  },
+  {
+    "id": "s6",
+    "state": "tied",
+    "phase": "early",
+    "situation": "L'adversaire joue en losange au milieu, vos ailes sont totalement libres mais vos latéraux n'osent pas monter.",
+    "choices": [
+      {
+        "text": "Ordre clair : latéraux haut",
+        "effect": "Surnombre offensif, défense à 2.",
+        "bonus": 9
+      },
+      {
+        "text": "Un seul latéral monte à la fois",
+        "effect": "Compromis prudent.",
+        "bonus": 5
+      },
+      {
+        "text": "Garder le bloc bas",
+        "effect": "Inexploite la faiblesse.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s7",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Premières minutes électriques : les deux équipes se rendent coup pour coup mais aucune occasion franche.",
+    "choices": [
+      {
+        "text": "Calmer le tempo, conserver",
+        "effect": "Reprend le contrôle, moins de risques.",
+        "bonus": 6
+      },
+      {
+        "text": "Rester dans l'intensité",
+        "effect": "Suit le rythme adverse, fatigue.",
+        "bonus": 4
+      },
+      {
+        "text": "Lancer un long ballon dans le dos",
+        "effect": "Tentative de coup d'éclat.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s8",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Leur défenseur central est très lent. Votre 9 est plus rapide mais il ne reçoit que des ballons dans les pieds.",
+    "choices": [
+      {
+        "text": "Consigne : ballons dans la profondeur",
+        "effect": "Exploiter la lenteur adverse.",
+        "bonus": 10
+      },
+      {
+        "text": "Faire descendre votre 9 pour fixer",
+        "effect": "Crée de l'espace pour les ailiers.",
+        "bonus": 6
+      },
+      {
+        "text": "Ne rien changer",
+        "effect": "Inexploite un avantage clair.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s9",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Vous démarrez en 4-3-3 mais leur 3-5-2 vous prend tout le milieu de terrain.",
+    "choices": [
+      {
+        "text": "Passer en 4-4-2 losange",
+        "effect": "Égalité numérique au milieu.",
+        "bonus": 9
+      },
+      {
+        "text": "Faire descendre un ailier",
+        "effect": "Adapte sans changer le système.",
+        "bonus": 6
+      },
+      {
+        "text": "Tenir le 4-3-3",
+        "effect": "Pari obstiné, risqué.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s10",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Votre gardien sort une parade décisive dès la 8ème minute. L'équipe semble réveillée.",
+    "choices": [
+      {
+        "text": "Pousser tout de suite",
+        "effect": "Profiter de l'élan psychologique.",
+        "bonus": 7
+      },
+      {
+        "text": "Conserver et installer le jeu",
+        "effect": "Capitaliser sans précipitation.",
+        "bonus": 5
+      },
+      {
+        "text": "Reculer pour se rassurer",
+        "effect": "Annule l'effet de la parade.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s11",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Le ballon tourne sans danger des deux côtés. Le public commence à siffler, vos joueurs hésitent à prendre des risques.",
+    "choices": [
+      {
+        "text": "Faire entrer un percuteur",
+        "effect": "Risque, mais débloque le match.",
+        "bonus": 8
+      },
+      {
+        "text": "Demander un changement de tempo",
+        "effect": "Casser le rythme adverse.",
+        "bonus": 6
+      },
+      {
+        "text": "Attendre une faute de leur part",
+        "effect": "Stratégie passive, public mécontent.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s12",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Votre milieu offensif vient de réussir trois passes décisives ratées au dernier moment. La précision manque.",
+    "choices": [
+      {
+        "text": "Le maintenir, c'est statistique",
+        "effect": "Pari sur le retournement.",
+        "bonus": 5
+      },
+      {
+        "text": "Le sortir pour un buteur direct",
+        "effect": "Renoue avec l'efficacité.",
+        "bonus": 7
+      },
+      {
+        "text": "Le déplacer côté gauche",
+        "effect": "Changer son angle, surprise.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s13",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "L'adversaire monopolise le ballon mais ne crée rien. Vos joueurs subissent et s'épuisent à courir.",
+    "choices": [
+      {
+        "text": "Pressing tout terrain ciblé",
+        "effect": "Couper leur jeu de relance, fatigue.",
+        "bonus": 7
+      },
+      {
+        "text": "Bloc médian compact",
+        "effect": "Limiter, accepter de subir.",
+        "bonus": 5
+      },
+      {
+        "text": "Changement de système 5-3-2",
+        "effect": "Surnombre défensif, fragilise les ailes.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s14",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Votre attaquant vient de manquer une occasion énorme. Le groupe baisse les bras, l'adversaire le sent.",
+    "choices": [
+      {
+        "text": "Discours rageur depuis le banc",
+        "effect": "Réveil possible ou crispation totale.",
+        "bonus": 8
+      },
+      {
+        "text": "Faire monter votre arrière latéral",
+        "effect": "Surnombre offensif, flanc exposé.",
+        "bonus": 6
+      },
+      {
+        "text": "Calmer le jeu, conserver",
+        "effect": "Stabilise mais laisse l'initiative.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s15",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Le milieu adverse est dépassé physiquement. Vos relais peuvent prendre le dessus si vous appuyez maintenant.",
+    "choices": [
+      {
+        "text": "Accélérer le tempo, jeu vertical",
+        "effect": "Profite de leur fatigue, exigeant.",
+        "bonus": 11
+      },
+      {
+        "text": "Renforcer le milieu (3e milieu)",
+        "effect": "Domination installée, moins de tranchant.",
+        "bonus": 8
+      },
+      {
+        "text": "Garder le rythme actuel",
+        "effect": "Stable mais opportunité manquée.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s16",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Le gardien adverse multiplie les arrêts décisifs. Vos joueurs commencent à forcer leurs frappes de loin.",
+    "choices": [
+      {
+        "text": "Combinaisons courtes dans la surface",
+        "effect": "Plus de précision, prend du temps.",
+        "bonus": 9
+      },
+      {
+        "text": "Centres aériens systématiques",
+        "effect": "Met le gardien sous pression, prévisible.",
+        "bonus": 6
+      },
+      {
+        "text": "Tirs lointains assumés",
+        "effect": "Loterie, baisse le moral si rien.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s17",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Votre ailier est fauché à l'entrée de la surface. Coup franc en position idéale, mais l'arbitre n'a pas mis jaune.",
+    "choices": [
+      {
+        "text": "Tir direct sur le but",
+        "effect": "Frappe puissante, mur bien placé.",
+        "bonus": 10
+      },
+      {
+        "text": "Combinaison à deux",
+        "effect": "Surprend si bien exécutée.",
+        "bonus": 8
+      },
+      {
+        "text": "Centre brossé second poteau",
+        "effect": "Joue sur le pic du grand attaquant.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s18",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Vos deux milieux centraux jouent dos au but en permanence. Aucune verticalité, le match s'enlise.",
+    "choices": [
+      {
+        "text": "Consigne : conduire balle au pied",
+        "effect": "Casser les lignes, prise de risque.",
+        "bonus": 9
+      },
+      {
+        "text": "Sortir un milieu pour un meneur",
+        "effect": "Apporte la créativité manquante.",
+        "bonus": 7
+      },
+      {
+        "text": "Continuer la possession sécurisée",
+        "effect": "Aucune progression.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s19",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "L'adversaire vient de marquer mais l'arbitre signale un hors-jeu. Leur banc explose en colère.",
+    "choices": [
+      {
+        "text": "Profiter du désordre, accélérer",
+        "effect": "Frapper pendant qu'ils râlent.",
+        "bonus": 10
+      },
+      {
+        "text": "Ramener le ballon calmement",
+        "effect": "Reprendre le contrôle posément.",
+        "bonus": 5
+      },
+      {
+        "text": "Rester dans le jeu sans changement",
+        "effect": "Stable, n'exploite pas le contexte.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s20",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Votre buteur a une crampe légère mais veut continuer à tout prix. Il vous fait un signe ambigu.",
+    "choices": [
+      {
+        "text": "Le faire sortir préventivement",
+        "effect": "Préserve l'avenir, retire l'arme.",
+        "bonus": 4
+      },
+      {
+        "text": "Le laisser jouer 5 minutes test",
+        "effect": "Compromis, risque de blessure.",
+        "bonus": 6
+      },
+      {
+        "text": "Lui faire confiance jusqu'à la fin",
+        "effect": "Pari sur le mental, risque haut.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s21",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Leur N°10 dicte le tempo et touche tous les ballons. Personne ne lui colle au train.",
+    "choices": [
+      {
+        "text": "Affecter un homme uniquement à lui",
+        "effect": "Le supprime du jeu, désorganise.",
+        "bonus": 9
+      },
+      {
+        "text": "Pressing collectif sur son côté",
+        "effect": "L'isole, demande beaucoup d'effort.",
+        "bonus": 7
+      },
+      {
+        "text": "Ne rien changer, ils s'adapteront",
+        "effect": "Laisse l'adversaire dominer.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s22",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Votre défense centrale est régulièrement battue dans les airs sur leurs centres. Coup-franc dangereux à venir.",
+    "choices": [
+      {
+        "text": "Faire descendre un grand milieu",
+        "effect": "Bétonne l'aérien, fragilise le milieu.",
+        "bonus": 7
+      },
+      {
+        "text": "Zone mixte sur le coup-franc",
+        "effect": "Compromis classique.",
+        "bonus": 5
+      },
+      {
+        "text": "Marquage individuel strict",
+        "effect": "Risque de fautes, mais clair.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s23",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Vous gagnez tous les duels au milieu mais vos transitions manquent de profondeur.",
+    "choices": [
+      {
+        "text": "Demander aux ailiers d'attaquer le dos",
+        "effect": "Exploite vos récupérations.",
+        "bonus": 9
+      },
+      {
+        "text": "Recycler la possession à l'arrière",
+        "effect": "Sécurise sans danger.",
+        "bonus": 3
+      },
+      {
+        "text": "Tirer dès que possible",
+        "effect": "Impulsivité, manque de patience.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s24",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Leur entraîneur vient de faire un triple changement offensif. Le score est de 0-0.",
+    "choices": [
+      {
+        "text": "Anticiper avec un défenseur frais",
+        "effect": "Réactivité, frais physiquement.",
+        "bonus": 8
+      },
+      {
+        "text": "Garder la même équipe",
+        "effect": "Confiance dans le bloc en place.",
+        "bonus": 4
+      },
+      {
+        "text": "Reculer en bloc bas",
+        "effect": "Défensif, leur cède l'initiative.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s25",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Vous obtenez un corner. Votre buteur principal a déjà perdu trois duels aériens aujourd'hui.",
+    "choices": [
+      {
+        "text": "Corner rentrant sur le premier poteau",
+        "effect": "Variante surprise.",
+        "bonus": 7
+      },
+      {
+        "text": "Corner classique sur le pic aérien",
+        "effect": "Standard mais le pic est en méforme.",
+        "bonus": 4
+      },
+      {
+        "text": "Jouer court à deux",
+        "effect": "Conservation, peu d'occasions créées.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s26",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Le temps file, vos joueurs poussent mais leur défense est imperméable. Frustration palpable.",
+    "choices": [
+      {
+        "text": "Sortir un milieu pour un attaquant",
+        "effect": "All in offensif, défense fragile.",
+        "bonus": 10
+      },
+      {
+        "text": "Multiplier les centres",
+        "effect": "Pression aérienne, prévisible.",
+        "bonus": 6
+      },
+      {
+        "text": "Garder le contrôle, attendre",
+        "effect": "Patience, mais le temps presse.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s27",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Votre milieu défensif vient de prendre un jaune. Il marche sur des œufs maintenant.",
+    "choices": [
+      {
+        "text": "Le faire sortir préventivement",
+        "effect": "Évite l'expulsion, perd un cadre.",
+        "bonus": 7
+      },
+      {
+        "text": "Le repositionner plus haut",
+        "effect": "Moins de duels, moins de risque.",
+        "bonus": 6
+      },
+      {
+        "text": "Le laisser dans son rôle",
+        "effect": "Pari sur sa maîtrise.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s28",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Le public local pousse derrière vous (à domicile) à fond. L'adversaire commence à se replier.",
+    "choices": [
+      {
+        "text": "Surcharger le côté du public",
+        "effect": "Utiliser l'énergie ambiante.",
+        "bonus": 9
+      },
+      {
+        "text": "Garder un équilibre dans les zones",
+        "effect": "Solide, n'exploite pas l'élan.",
+        "bonus": 4
+      },
+      {
+        "text": "Demander de la patience",
+        "effect": "Brise l'élan du stade.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s29",
+    "state": "tied",
+    "phase": "late",
+    "situation": "À 10 minutes de la fin, leur 9 se blesse. Ils manquent de remplaçant offensif.",
+    "choices": [
+      {
+        "text": "Passer en attaque totale",
+        "effect": "Profiter du déséquilibre adverse.",
+        "bonus": 11
+      },
+      {
+        "text": "Avancer juste un cran",
+        "effect": "Compromis prudent.",
+        "bonus": 6
+      },
+      {
+        "text": "Continuer comme avant",
+        "effect": "Manque une fenêtre tactique.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s30",
+    "state": "tied",
+    "phase": "late",
+    "situation": "L'arbitre annonce 6 minutes de temps additionnel. Vos joueurs ont l'air épuisés.",
+    "choices": [
+      {
+        "text": "Faire entrer 2 frais",
+        "effect": "Énergie nouvelle pour le sprint final.",
+        "bonus": 9
+      },
+      {
+        "text": "Encourager depuis la touche",
+        "effect": "Stimule sans changer le système.",
+        "bonus": 5
+      },
+      {
+        "text": "Demander de gérer le temps",
+        "effect": "Comportement passif risqué.",
+        "bonus": -1
+      }
+    ]
+  },
+  {
+    "id": "s31",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Vous obtenez un coup-franc à 25 mètres, position idéale pour votre spécialiste. Mais il est sur le banc depuis 20 minutes.",
+    "choices": [
+      {
+        "text": "Le faire entrer juste pour ça",
+        "effect": "Spécialiste mais frais à froid.",
+        "bonus": 7
+      },
+      {
+        "text": "Laisser votre tireur secondaire",
+        "effect": "Standard mais sans génie.",
+        "bonus": 5
+      },
+      {
+        "text": "Jouer en deux",
+        "effect": "Surprise mais peu de chance.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s32",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Leur gardien a l'air fatigué et concède des rebonds. Vos attaquants doivent suivre les frappes.",
+    "choices": [
+      {
+        "text": "Consigne : suiveur sur chaque frappe",
+        "effect": "Profite des erreurs du gardien.",
+        "bonus": 10
+      },
+      {
+        "text": "Privilégier les tirs cadrés",
+        "effect": "Logique, mais sans suiveur.",
+        "bonus": 6
+      },
+      {
+        "text": "Tirs lointains pour le faire bouger",
+        "effect": "L'use mais peu efficace.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s33",
+    "state": "tied",
+    "phase": "late",
+    "situation": "L'adversaire joue clairement pour le 0-0. Ils mangent les minutes avec des fautes intelligentes.",
+    "choices": [
+      {
+        "text": "Joueur à l'origine de la faute = tireur",
+        "effect": "Rusé, déstabilise leur plan.",
+        "bonus": 7
+      },
+      {
+        "text": "Pression haut pour récupérer vite",
+        "effect": "Casse leur temps mort.",
+        "bonus": 8
+      },
+      {
+        "text": "Subir, accepter le nul",
+        "effect": "Acceptation, public déçu.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s34",
+    "state": "tied",
+    "phase": "late",
+    "situation": "À 85ème, leur défenseur se fait avertir. Vos ailiers peuvent l'attaquer plus.",
+    "choices": [
+      {
+        "text": "Cibler son côté en attaque",
+        "effect": "Le pousser à la faute / l'exclusion.",
+        "bonus": 10
+      },
+      {
+        "text": "Continuer le jeu équilibré",
+        "effect": "Inexploite l'avantage.",
+        "bonus": 3
+      },
+      {
+        "text": "Provocation verbale",
+        "effect": "Anti-fair-play, risque d'antijeu.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s35",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Vous avez encore un changement. Trois options : un attaquant, un milieu créatif, ou un défenseur frais.",
+    "choices": [
+      {
+        "text": "Attaquant supplémentaire",
+        "effect": "Va chercher la victoire, défense exposée.",
+        "bonus": 8
+      },
+      {
+        "text": "Milieu créatif",
+        "effect": "Cherche la passe décisive, équilibré.",
+        "bonus": 7
+      },
+      {
+        "text": "Défenseur frais",
+        "effect": "Assure le 0-0, mais point unique.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s36",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Coup-franc indirect dans leur surface après un arrêt main du gardien. Tactique à choisir.",
+    "choices": [
+      {
+        "text": "Frappe directe au-dessus du mur",
+        "effect": "Variante audacieuse.",
+        "bonus": 9
+      },
+      {
+        "text": "Combinaison rapide à deux",
+        "effect": "Standard, mais leur défense est prête.",
+        "bonus": 6
+      },
+      {
+        "text": "Centre fort dans la mêlée",
+        "effect": "Loterie aérienne.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s37",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Votre adversaire vient de toucher le poteau. Vous avez eu chaud, c'est un signal.",
+    "choices": [
+      {
+        "text": "Resserrer immédiatement le bloc",
+        "effect": "Réaction défensive saine.",
+        "bonus": 7
+      },
+      {
+        "text": "Repartir à l'attaque vite",
+        "effect": "Profiter de leur tir manqué.",
+        "bonus": 6
+      },
+      {
+        "text": "Faire comme si de rien n'était",
+        "effect": "Confiance excessive.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s38",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Le terrain devient glissant sous une pluie soudaine. Les passes glissent et personne ne contrôle.",
+    "choices": [
+      {
+        "text": "Jeu long simplifié",
+        "effect": "Adapté aux conditions.",
+        "bonus": 8
+      },
+      {
+        "text": "Continuer le jeu de passes",
+        "effect": "Risque de glissades multiples.",
+        "bonus": -2
+      },
+      {
+        "text": "Réduire le tempo, sécuriser",
+        "effect": "Prudent, casse votre élan.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s39",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Votre arbitre a déjà sorti 4 jaunes pour votre équipe. Vous êtes en sursis.",
+    "choices": [
+      {
+        "text": "Discours : pas de duel à 50/50",
+        "effect": "Évite les expulsions.",
+        "bonus": 6
+      },
+      {
+        "text": "Sortir le joueur le plus à risque",
+        "effect": "Préventif, perte d'un titulaire.",
+        "bonus": 7
+      },
+      {
+        "text": "Garder l'agressivité",
+        "effect": "Risque énorme d'expulsion.",
+        "bonus": -5
+      }
+    ]
+  },
+  {
+    "id": "s40",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Le coach adverse a passé 5 minutes à crier sur l'arbitre. Il vient d'être averti.",
+    "choices": [
+      {
+        "text": "Profiter pour glisser une consigne",
+        "effect": "Réorganiser pendant le chaos.",
+        "bonus": 8
+      },
+      {
+        "text": "Rester calme et observer",
+        "effect": "Neutre, on regarde.",
+        "bonus": 4
+      },
+      {
+        "text": "Crier aussi pour mettre la pression",
+        "effect": "Risque que l'arbitre se braque contre vous.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s41",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Vous sentez que l'adversaire va craquer dans les 5 prochaines minutes. Mais vos joueurs sont nerveux aussi.",
+    "choices": [
+      {
+        "text": "Appeler le capitaine pour calmer",
+        "effect": "Stabilise mentalement.",
+        "bonus": 8
+      },
+      {
+        "text": "Mettre la pression maximale",
+        "effect": "Final all in.",
+        "bonus": 9
+      },
+      {
+        "text": "Conserver, attendre la faute",
+        "effect": "Passif au mauvais moment.",
+        "bonus": 1
+      }
+    ]
+  },
+  {
+    "id": "s42",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "L'adversaire revient à 11 après une demande de soin. Votre attaque a l'avantage numérique 1 minute.",
+    "choices": [
+      {
+        "text": "Lancer un long ballon dans la profondeur",
+        "effect": "Exploite immédiatement le surnombre.",
+        "bonus": 11
+      },
+      {
+        "text": "Conserver pour faire courir",
+        "effect": "Possession safe, n'exploite pas.",
+        "bonus": 3
+      },
+      {
+        "text": "Tactique normale, attendre",
+        "effect": "Manque la fenêtre.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s43",
+    "state": "tied",
+    "phase": "early",
+    "situation": "À la 12ème minute, votre ailier dribble 3 adversaires et tire au-dessus. Le public l'applaudit.",
+    "choices": [
+      {
+        "text": "Lui donner la balle constamment",
+        "effect": "Joueur en confiance, multiplier ses touches.",
+        "bonus": 9
+      },
+      {
+        "text": "L'utiliser comme leurre",
+        "effect": "Crée des espaces pour les autres.",
+        "bonus": 7
+      },
+      {
+        "text": "Lui demander de se calmer",
+        "effect": "Coupe son élan inutilement.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s44",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Vous notez que leur 6 fait toujours la même course de couverture. Il y a un automatisme à exploiter.",
+    "choices": [
+      {
+        "text": "Faire la course inverse à cet endroit",
+        "effect": "Exploit tactique précis.",
+        "bonus": 10
+      },
+      {
+        "text": "Le test au prochain ballon",
+        "effect": "Vérifie avant d'investir.",
+        "bonus": 6
+      },
+      {
+        "text": "Continuer sans cibler ça",
+        "effect": "Manque une lecture intéressante.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s45",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Votre 10 et votre 9 ne se trouvent pas en début de match. Aucune connexion entre les lignes.",
+    "choices": [
+      {
+        "text": "Échanger leurs zones de jeu",
+        "effect": "Casse la mécanique défensive adverse.",
+        "bonus": 8
+      },
+      {
+        "text": "Faire descendre le 9 vers le 10",
+        "effect": "Construire ensemble, perd la pointe.",
+        "bonus": 6
+      },
+      {
+        "text": "Conserver les rôles",
+        "effect": "Insiste sur un automatisme cassé.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s46",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Coup-franc défensif à 18 mètres de votre but. Leur tireur a déjà mis une frappe sur la transversale.",
+    "choices": [
+      {
+        "text": "Mur à 5 joueurs",
+        "effect": "Cache la vue, laisse côté côté libre.",
+        "bonus": 7
+      },
+      {
+        "text": "Mur à 4 + gardien sur l'angle ouvert",
+        "effect": "Compromis classique solide.",
+        "bonus": 8
+      },
+      {
+        "text": "Pas de mur, marquage rapproché",
+        "effect": "Audacieux, expose le tir direct.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s47",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "L'arbitre refuse un penalty évident en votre faveur. Vos joueurs sont remontés.",
+    "choices": [
+      {
+        "text": "Canaliser la rage en attaque",
+        "effect": "Utiliser l'énergie négative.",
+        "bonus": 9
+      },
+      {
+        "text": "Demander le calme",
+        "effect": "Évite les fautes de frustration.",
+        "bonus": 5
+      },
+      {
+        "text": "Continuer à protester",
+        "effect": "Sort l'équipe du match.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s48",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Votre adversaire change de gardien à la 18ème pour blessure. Le remplaçant n'a pas joué depuis 3 mois.",
+    "choices": [
+      {
+        "text": "Tirs lointains immédiats",
+        "effect": "Test le rouilllage du gardien.",
+        "bonus": 9
+      },
+      {
+        "text": "Centres aériens pour le perturber",
+        "effect": "Exploiter son timing rouillé.",
+        "bonus": 7
+      },
+      {
+        "text": "Jeu normal, voir d'abord",
+        "effect": "Manque une fenêtre à chaud.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s49",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Votre joueur clé fait signe qu'il a un coup. Il dit pouvoir tenir mais boîte légèrement.",
+    "choices": [
+      {
+        "text": "Le sortir maintenant",
+        "effect": "Préserve, perd l'arme.",
+        "bonus": 6
+      },
+      {
+        "text": "Lui dire de jouer simple",
+        "effect": "Compromis, l'utilise sans le forcer.",
+        "bonus": 7
+      },
+      {
+        "text": "Continuer à le solliciter",
+        "effect": "Risque de blessure grave.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s50",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Vous avez 60% de possession mais 0 tir cadré. L'adversaire ricane.",
+    "choices": [
+      {
+        "text": "Faire entrer un finisseur direct",
+        "effect": "Apporte le danger manquant.",
+        "bonus": 9
+      },
+      {
+        "text": "Tirs assumés dès l'entrée de la surface",
+        "effect": "Casse la stérilité.",
+        "bonus": 7
+      },
+      {
+        "text": "Continuer à construire",
+        "effect": "Insiste sur une stratégie inefficace.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s51",
+    "state": "tied",
+    "phase": "early",
+    "situation": "Vous repérez que leur défense est très haute. Votre attaquant le plus rapide attend dans le rond central.",
+    "choices": [
+      {
+        "text": "Lancement long dans la profondeur",
+        "effect": "Exploit clair, but probable.",
+        "bonus": 11
+      },
+      {
+        "text": "Combinaison courte d'abord",
+        "effect": "Manque l'évidence tactique.",
+        "bonus": 4
+      },
+      {
+        "text": "Test avec un milieu d'abord",
+        "effect": "Vérifie avant d'attaquer.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s52",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Leur entraîneur vient de changer son système en cours de match. Vos joueurs sont déboussolés.",
+    "choices": [
+      {
+        "text": "Pause tactique : appeler le capitaine",
+        "effect": "Réorganise sur le terrain.",
+        "bonus": 8
+      },
+      {
+        "text": "Crier les consignes individuelles",
+        "effect": "Solution rapide mais bruyante.",
+        "bonus": 6
+      },
+      {
+        "text": "Laisser les joueurs s'adapter seuls",
+        "effect": "Risque de prendre un but.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s53",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Vous obtenez un avantage numérique : leur défenseur expulsé pour un deuxième jaune.",
+    "choices": [
+      {
+        "text": "Passer en attaque totale",
+        "effect": "Profite à fond du surnombre.",
+        "bonus": 12
+      },
+      {
+        "text": "Ajouter un attaquant équilibré",
+        "effect": "Renforce sans déséquilibrer.",
+        "bonus": 9
+      },
+      {
+        "text": "Conserver le système",
+        "effect": "Manque un avantage rare.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s54",
+    "state": "tied",
+    "phase": "mid",
+    "situation": "Une bagarre éclate entre votre 9 et leur défenseur. L'arbitre sépare et avertit les deux.",
+    "choices": [
+      {
+        "text": "Sortir votre 9 immédiatement",
+        "effect": "Évite l'expulsion, perte d'efficacité.",
+        "bonus": 7
+      },
+      {
+        "text": "Calmer mais le maintenir",
+        "effect": "Pari sur sa maîtrise.",
+        "bonus": 6
+      },
+      {
+        "text": "L'encourager à provoquer encore",
+        "effect": "Risque énorme.",
+        "bonus": -5
+      }
+    ]
+  },
+  {
+    "id": "s55",
+    "state": "tied",
+    "phase": "late",
+    "situation": "Leur capitaine sort sur civière. Leur équipe est sous le choc.",
+    "choices": [
+      {
+        "text": "Accélérer immédiatement le tempo",
+        "effect": "Profiter du moment d'émotion.",
+        "bonus": 10
+      },
+      {
+        "text": "Continuer normalement",
+        "effect": "Respect mais manque l'opportunité.",
+        "bonus": 4
+      },
+      {
+        "text": "Ralentir par fair-play",
+        "effect": "Geste louable, perte d'avantage.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s56",
+    "state": "winning",
+    "phase": "early",
+    "situation": "Vous menez 1-0 dès la 15ème minute. L'adversaire est sonné mais vous voyez l'envie de relâcher.",
+    "choices": [
+      {
+        "text": "Garder la pression haute",
+        "effect": "Cherche le 2-0 décisif.",
+        "bonus": 9
+      },
+      {
+        "text": "Reculer en bloc bas",
+        "effect": "Trop tôt, leur redonne confiance.",
+        "bonus": -3
+      },
+      {
+        "text": "Continuer normalement",
+        "effect": "Pas d'effet psychologique exploité.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s57",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Score 1-0 à la mi-temps. Vos joueurs sont confiants mais l'adversaire va clairement réagir.",
+    "choices": [
+      {
+        "text": "Renforcer le milieu défensif",
+        "effect": "Anticiper la vague adverse.",
+        "bonus": 8
+      },
+      {
+        "text": "Ajouter un attaquant pour le 2-0",
+        "effect": "Sceller le score.",
+        "bonus": 7
+      },
+      {
+        "text": "Ne pas toucher à l'équipe gagnante",
+        "effect": "Confiance dans les automatismes.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s58",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 2-0, l'adversaire pousse mais sans grande clarté. Vos joueurs respirent.",
+    "choices": [
+      {
+        "text": "Gestion de match : posséder calmement",
+        "effect": "Casse leur élan.",
+        "bonus": 7
+      },
+      {
+        "text": "Chercher le KO 3-0",
+        "effect": "Tuer le suspense, risque de contre.",
+        "bonus": 6
+      },
+      {
+        "text": "Reculer en bloc bas",
+        "effect": "Subir, leur donne le ballon.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s59",
+    "state": "winning",
+    "phase": "late",
+    "situation": "1-0 à 10 minutes de la fin. L'adversaire jette toutes ses forces dans la bataille.",
+    "choices": [
+      {
+        "text": "Faire entrer un défenseur central",
+        "effect": "Bétonne pour les minutes finales.",
+        "bonus": 8
+      },
+      {
+        "text": "Maintenir le bloc actuel",
+        "effect": "Confiance, mais ils poussent fort.",
+        "bonus": 4
+      },
+      {
+        "text": "Faire entrer un attaquant rapide en contre",
+        "effect": "Tente de tuer le match en contre.",
+        "bonus": 9
+      }
+    ]
+  },
+  {
+    "id": "s60",
+    "state": "winning",
+    "phase": "late",
+    "situation": "Vous menez 2-1, ils ont un dernier coup-franc à 25 mètres. Leur tireur est dangereux.",
+    "choices": [
+      {
+        "text": "Mur à 5 + marquage individuel",
+        "effect": "Maximum de présence.",
+        "bonus": 9
+      },
+      {
+        "text": "Zone classique sur les centres possibles",
+        "effect": "Standard, prévoit le second ballon.",
+        "bonus": 6
+      },
+      {
+        "text": "Sortir préventivement un milieu fatigué",
+        "effect": "Frais sur les seconds ballons.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s61",
+    "state": "winning",
+    "phase": "early",
+    "situation": "Vous menez 1-0 mais votre milieu défensif vient de prendre un jaune dès la 20ème.",
+    "choices": [
+      {
+        "text": "Le sortir maintenant, c'est encore tôt",
+        "effect": "Préventif mais coûteux.",
+        "bonus": 6
+      },
+      {
+        "text": "Le repositionner plus haut",
+        "effect": "Moins de duels défensifs.",
+        "bonus": 7
+      },
+      {
+        "text": "Le laisser jouer normalement",
+        "effect": "Risque d'expulsion.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s62",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Votre buteur vient d'inscrire un doublé. L'adversaire le marque maintenant à deux.",
+    "choices": [
+      {
+        "text": "Le laisser fixer la défense",
+        "effect": "Crée de l'espace pour les autres.",
+        "bonus": 9
+      },
+      {
+        "text": "Le sortir pour préserver et gérer",
+        "effect": "Économise mais le banc perd le héros.",
+        "bonus": 4
+      },
+      {
+        "text": "Continuer à jouer pour lui",
+        "effect": "Prévisible, ils anticipent.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s63",
+    "state": "winning",
+    "phase": "late",
+    "situation": "Vous menez 3-0, le match est plié. Vos jeunes piaffent sur le banc.",
+    "choices": [
+      {
+        "text": "Faire entrer 2-3 jeunes",
+        "effect": "Donne du temps de jeu et préserve.",
+        "bonus": 7
+      },
+      {
+        "text": "Garder la même équipe",
+        "effect": "Aucun intérêt sportif.",
+        "bonus": 3
+      },
+      {
+        "text": "Jouer la possession à 8 défenseurs",
+        "effect": "Inacceptable pour le public.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s64",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 1-0. Leur ailier a déjà tenté 5 dribbles consécutifs contre votre latéral. Le 6ème va passer.",
+    "choices": [
+      {
+        "text": "Aide systématique avec un milieu",
+        "effect": "Couper la solution préférée.",
+        "bonus": 9
+      },
+      {
+        "text": "Changer le latéral",
+        "effect": "Frais et avec une autre approche.",
+        "bonus": 7
+      },
+      {
+        "text": "Lui demander de tenir encore",
+        "effect": "Risque imminent de but.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s65",
+    "state": "winning",
+    "phase": "late",
+    "situation": "85ème, vous gagnez 1-0. Leur entraîneur sort 2 attaquants. C'est all-in adverse.",
+    "choices": [
+      {
+        "text": "Geler le match avec des fautes intelligentes",
+        "effect": "Mange le chrono, public déçu mais efficace.",
+        "bonus": 8
+      },
+      {
+        "text": "Contre-attaque à 2 joueurs",
+        "effect": "Tente le 2-0 en exploitant leur avancée.",
+        "bonus": 9
+      },
+      {
+        "text": "Bloc bas serré",
+        "effect": "Subit, peut payer cher.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s66",
+    "state": "winning",
+    "phase": "early",
+    "situation": "1-0 à la 25ème. Vos joueurs sont en confiance et veulent dribbler à tout prix.",
+    "choices": [
+      {
+        "text": "Rappeler les fondamentaux : passe",
+        "effect": "Évite les pertes de balle.",
+        "bonus": 7
+      },
+      {
+        "text": "Les laisser exprimer leur talent",
+        "effect": "Belles séquences mais risques.",
+        "bonus": 5
+      },
+      {
+        "text": "Demander encore plus d'audace",
+        "effect": "Joueurs survoltés, défense exposée.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s67",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 2-1 mais l'arbitre n'a pas vu une faute claire dans votre surface. Soulagement.",
+    "choices": [
+      {
+        "text": "Profiter pour relancer rapidement",
+        "effect": "Exploit psychologique.",
+        "bonus": 8
+      },
+      {
+        "text": "Demander la possession",
+        "effect": "Calme le jeu prudemment.",
+        "bonus": 6
+      },
+      {
+        "text": "Reculer pour absorber leur frustration",
+        "effect": "Pari risqué.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s68",
+    "state": "winning",
+    "phase": "late",
+    "situation": "78ème, score 1-0. Vos cadres marchent, vos jeunes courent encore.",
+    "choices": [
+      {
+        "text": "Double changement : cadres → jeunes",
+        "effect": "Énergie pour finir le match.",
+        "bonus": 9
+      },
+      {
+        "text": "Un seul changement préventif",
+        "effect": "Compromis classique.",
+        "bonus": 7
+      },
+      {
+        "text": "Garder l'équipe en place",
+        "effect": "Risque d'égalisation par fatigue.",
+        "bonus": -1
+      }
+    ]
+  },
+  {
+    "id": "s69",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 1-0. Coup-franc à 30 mètres pour vous, position semi-tirable.",
+    "choices": [
+      {
+        "text": "Tir direct ambitieux",
+        "effect": "Loterie, peut tuer le match.",
+        "bonus": 6
+      },
+      {
+        "text": "Ballon dans la surface au pic",
+        "effect": "Standard solide.",
+        "bonus": 7
+      },
+      {
+        "text": "Jeu en deux pour reconstruire",
+        "effect": "Conserver la possession.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s70",
+    "state": "winning",
+    "phase": "late",
+    "situation": "1-0 à la 80ème. Votre 9 est totalement seul devant le gardien sur un long ballon.",
+    "choices": [
+      {
+        "text": "Il doit chercher la passe au coéquipier",
+        "effect": "Solidaire mais hésitant.",
+        "bonus": 6
+      },
+      {
+        "text": "Il doit tirer immédiatement",
+        "effect": "Tue le match si réussi.",
+        "bonus": 10
+      },
+      {
+        "text": "Il doit conserver et user du temps",
+        "effect": "Manque une grosse occasion.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s71",
+    "state": "winning",
+    "phase": "early",
+    "situation": "Vous menez 1-0. Votre meneur de jeu vient de réussir 12 passes consécutives.",
+    "choices": [
+      {
+        "text": "L'utiliser comme métronome central",
+        "effect": "Stabilise la possession.",
+        "bonus": 8
+      },
+      {
+        "text": "L'envoyer dans le dernier tiers",
+        "effect": "Crée plus de danger.",
+        "bonus": 7
+      },
+      {
+        "text": "Lui demander de se reposer",
+        "effect": "Démotivant, casse la dynamique.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s72",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 2-0 mais venez d'encaisser un but. L'adversaire est relancé.",
+    "choices": [
+      {
+        "text": "Stabiliser immédiatement par un changement",
+        "effect": "Casse leur élan.",
+        "bonus": 8
+      },
+      {
+        "text": "Appeler le capitaine pour resserrer",
+        "effect": "Solution mentale rapide.",
+        "bonus": 7
+      },
+      {
+        "text": "Ne pas paniquer, continuer",
+        "effect": "Confiance, mais ils sentent la faille.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s73",
+    "state": "winning",
+    "phase": "late",
+    "situation": "2-1 à la 88ème. Le public vous siffle parce que vous reculez trop.",
+    "choices": [
+      {
+        "text": "Relancer une attaque pour le public",
+        "effect": "Gestes pour les fans, risque de contre.",
+        "bonus": 7
+      },
+      {
+        "text": "Conservation au milieu",
+        "effect": "Compromis, faisable.",
+        "bonus": 6
+      },
+      {
+        "text": "Continuer en bloc bas",
+        "effect": "Public furieux.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s74",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous gagnez 3-1 et votre adversaire perd un joueur sur expulsion. Match déjà presque fini.",
+    "choices": [
+      {
+        "text": "Faire tourner l'effectif",
+        "effect": "Donne du temps aux remplaçants.",
+        "bonus": 7
+      },
+      {
+        "text": "Continuer à chercher des buts",
+        "effect": "Confort, soigne le goal-average.",
+        "bonus": 8
+      },
+      {
+        "text": "Possession sans danger",
+        "effect": "Manque de respect, public moyennent.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s75",
+    "state": "winning",
+    "phase": "early",
+    "situation": "Vous menez 1-0 grâce à un csc. Vos joueurs n'ont pas confiance dans la qualité.",
+    "choices": [
+      {
+        "text": "Insister sur l'attaque pour confirmer",
+        "effect": "Cherche un vrai but.",
+        "bonus": 7
+      },
+      {
+        "text": "Stabiliser et attendre la mi-temps",
+        "effect": "Solide mais peu confortable.",
+        "bonus": 5
+      },
+      {
+        "text": "Tirer de loin pour libérer",
+        "effect": "Désespoir d'efficacité.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s76",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 1-0. Leur entraîneur enchaîne 2 changements offensifs simultanés.",
+    "choices": [
+      {
+        "text": "Faire entrer un défenseur central immédiatement",
+        "effect": "Anticipe la vague.",
+        "bonus": 8
+      },
+      {
+        "text": "Repositionner les milieux plus bas",
+        "effect": "Compromis sans changement.",
+        "bonus": 6
+      },
+      {
+        "text": "Ne rien changer pour le moment",
+        "effect": "Pari sur la stabilité.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s77",
+    "state": "winning",
+    "phase": "late",
+    "situation": "75ème, 2-0. Votre buteur veut son triplé absolument et perd des ballons par individualisme.",
+    "choices": [
+      {
+        "text": "Lui parler depuis la touche",
+        "effect": "Le recadre tactiquement.",
+        "bonus": 7
+      },
+      {
+        "text": "Le faire sortir sous les applaudissements",
+        "effect": "Récompense et le préserve.",
+        "bonus": 8
+      },
+      {
+        "text": "Le laisser faire",
+        "effect": "L'équipe en souffre.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s78",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 1-0. Votre gardien envoie un dégagement sur la tête de leur 6 qui est à 50 mètres.",
+    "choices": [
+      {
+        "text": "Consigne : varier les dégagements",
+        "effect": "Casse leur anticipation.",
+        "bonus": 7
+      },
+      {
+        "text": "Construire à partir de derrière",
+        "effect": "Plus exigeant techniquement.",
+        "bonus": 8
+      },
+      {
+        "text": "Continuer les longs ballons",
+        "effect": "Prévisible, on perd la possession.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s79",
+    "state": "winning",
+    "phase": "early",
+    "situation": "Vous menez 1-0 grâce à un coup de génie. L'équipe n'a pas montré grand chose collectivement.",
+    "choices": [
+      {
+        "text": "Demander plus de mouvement collectif",
+        "effect": "Cherche à dominer en plus.",
+        "bonus": 7
+      },
+      {
+        "text": "Capitaliser sur les coups de génie",
+        "effect": "Pari sur l'inspiration.",
+        "bonus": 5
+      },
+      {
+        "text": "Gérer prudemment l'avance",
+        "effect": "Trop tôt pour gérer.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s80",
+    "state": "winning",
+    "phase": "late",
+    "situation": "82ème, 1-0. Vos joueurs ne demandent qu'à fêter la victoire.",
+    "choices": [
+      {
+        "text": "Rappeler la concentration totale",
+        "effect": "Évite le relâchement fatal.",
+        "bonus": 9
+      },
+      {
+        "text": "Les laisser profiter du moment",
+        "effect": "Risque d'erreur en fin de match.",
+        "bonus": -2
+      },
+      {
+        "text": "Demander un troisième",
+        "effect": "Maintient la concentration.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s81",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 2-1. Vos jeunes sur le banc demandent leur chance, le public les soutient.",
+    "choices": [
+      {
+        "text": "Faire entrer un jeune percutant",
+        "effect": "Énergie nouvelle.",
+        "bonus": 7
+      },
+      {
+        "text": "Attendre que le match se calme",
+        "effect": "Prudent, manque d'audace.",
+        "bonus": 5
+      },
+      {
+        "text": "Tout miser sur les cadres expérimentés",
+        "effect": "Sécurité, mais fatigue.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s82",
+    "state": "winning",
+    "phase": "late",
+    "situation": "Vous menez 2-0 mais leur attaquant vedette est en mode rageur après deux échecs.",
+    "choices": [
+      {
+        "text": "Marquage à deux sur lui spécifiquement",
+        "effect": "L'éteint, libère un milieu.",
+        "bonus": 9
+      },
+      {
+        "text": "Provocation verbale pour le faire craquer",
+        "effect": "Pari, peut dégénérer.",
+        "bonus": 4
+      },
+      {
+        "text": "Continuer le marquage normal",
+        "effect": "Risque qu'il marque.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s83",
+    "state": "winning",
+    "phase": "early",
+    "situation": "1-0 à la 18ème. Votre 9 a déjà 3 occasions ratées. Il commence à douter visiblement.",
+    "choices": [
+      {
+        "text": "Le rassurer publiquement",
+        "effect": "Mental boost.",
+        "bonus": 7
+      },
+      {
+        "text": "L'orienter vers le travail de pivot",
+        "effect": "Lui donne un rôle plus simple.",
+        "bonus": 8
+      },
+      {
+        "text": "Le menacer de sortie",
+        "effect": "Pression contre-productive.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s84",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 1-0. Coup-franc dangereux pour vous à 22 mètres, votre milieu offensif veut le tirer.",
+    "choices": [
+      {
+        "text": "Le laisser tirer",
+        "effect": "Confiance dans la spécialité.",
+        "bonus": 7
+      },
+      {
+        "text": "Demander la combinaison",
+        "effect": "Plus collectif, moins direct.",
+        "bonus": 6
+      },
+      {
+        "text": "Centre dans la surface",
+        "effect": "Standard, pas spectaculaire.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s85",
+    "state": "winning",
+    "phase": "late",
+    "situation": "70ème, vous gagnez 3-0. Un peu d'arrogance dans le jeu de vos joueurs.",
+    "choices": [
+      {
+        "text": "Recadrer immédiatement",
+        "effect": "Évite l'humiliation perçue.",
+        "bonus": 7
+      },
+      {
+        "text": "Faire entrer du sang neuf calme",
+        "effect": "Pacifie l'ambiance.",
+        "bonus": 8
+      },
+      {
+        "text": "Profiter du show",
+        "effect": "Risque de bagarre.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s86",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Vous menez 1-0 et votre adversaire revient en jeu après une grosse occasion sur leur but.",
+    "choices": [
+      {
+        "text": "Encourager pour exploiter le moment",
+        "effect": "Pas de relâchement.",
+        "bonus": 8
+      },
+      {
+        "text": "Continuer normalement",
+        "effect": "Neutre.",
+        "bonus": 5
+      },
+      {
+        "text": "Reculer pour absorber",
+        "effect": "Trop tôt, leur redonne tout.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s87",
+    "state": "winning",
+    "phase": "late",
+    "situation": "Vous menez 2-0. Votre arrière latéral commence à monter à chaque ballon, totalement débridé.",
+    "choices": [
+      {
+        "text": "Le contenir verbalement",
+        "effect": "Évite le déséquilibre.",
+        "bonus": 7
+      },
+      {
+        "text": "L'accompagner avec un milieu en couverture",
+        "effect": "Compromis intelligent.",
+        "bonus": 8
+      },
+      {
+        "text": "Le laisser s'éclater",
+        "effect": "Risque énorme de contre.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s88",
+    "state": "winning",
+    "phase": "early",
+    "situation": "Vous menez 1-0. Le tableau d'affichage panne, plus personne ne voit le score.",
+    "choices": [
+      {
+        "text": "Tirer profit de la confusion",
+        "effect": "Exploit psychologique étrange.",
+        "bonus": 5
+      },
+      {
+        "text": "Demander le calme et la concentration",
+        "effect": "Professionnel.",
+        "bonus": 6
+      },
+      {
+        "text": "Plaisanter avec les joueurs",
+        "effect": "Détendu mais risqué.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s89",
+    "state": "winning",
+    "phase": "mid",
+    "situation": "Score 1-0. Leur capitaine quitte le terrain en colère après avoir contesté un jaune.",
+    "choices": [
+      {
+        "text": "Profiter du désordre adverse",
+        "effect": "Frapper pendant qu'ils se réorganisent.",
+        "bonus": 9
+      },
+      {
+        "text": "Maintenir le plan",
+        "effect": "Stable mais manque l'opportunité.",
+        "bonus": 4
+      },
+      {
+        "text": "Calmer le jeu",
+        "effect": "Cadeau gratuit à l'adversaire.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s90",
+    "state": "losing",
+    "phase": "early",
+    "situation": "Vous encaissez à la 5ème minute. Stade silencieux, vos joueurs sont sonnés.",
+    "choices": [
+      {
+        "text": "Réaction immédiate, pressing haut",
+        "effect": "Cherche l'égalisation rapide.",
+        "bonus": 9
+      },
+      {
+        "text": "Réorganiser tranquillement",
+        "effect": "Patience tactique.",
+        "bonus": 5
+      },
+      {
+        "text": "Discours rageur depuis la touche",
+        "effect": "Secouer, mais 5 minutes c'est tôt.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s91",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Mi-temps, vous êtes menés 0-1. L'adversaire joue le coup parfait jusqu'ici.",
+    "choices": [
+      {
+        "text": "Changement de système 3-4-3",
+        "effect": "Plus offensif, plus risqué.",
+        "bonus": 9
+      },
+      {
+        "text": "Faire entrer un meneur supplémentaire",
+        "effect": "Apporte la créativité.",
+        "bonus": 7
+      },
+      {
+        "text": "Discours et même système",
+        "effect": "Reste sur les mêmes problèmes.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s92",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Vous êtes menés 0-1. Votre milieu offensif touche enfin un ballon, dribble 2 et obtient un coup-franc.",
+    "choices": [
+      {
+        "text": "Lui confier le coup-franc",
+        "effect": "Capitaliser sur sa montée en puissance.",
+        "bonus": 9
+      },
+      {
+        "text": "Donner au tireur attitré",
+        "effect": "Standard mais brise la dynamique.",
+        "bonus": 5
+      },
+      {
+        "text": "Combinaison rapide",
+        "effect": "Alternative créative.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s93",
+    "state": "losing",
+    "phase": "late",
+    "situation": "75ème, vous êtes menés 1-2. L'adversaire défend bas, vos centres pleuvent sans rien.",
+    "choices": [
+      {
+        "text": "Faire entrer un grand 9 aérien",
+        "effect": "Cible directe pour les centres.",
+        "bonus": 10
+      },
+      {
+        "text": "Multiplier les frappes lointaines",
+        "effect": "Loterie désespérée.",
+        "bonus": 3
+      },
+      {
+        "text": "Continuer la stratégie",
+        "effect": "Inefficace, public déçu.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s94",
+    "state": "losing",
+    "phase": "late",
+    "situation": "85ème, score 0-1. Vous obtenez un penalty mais votre tireur attitré a déjà tiré une fois et c'est arrêté.",
+    "choices": [
+      {
+        "text": "Le laisser tirer à nouveau",
+        "effect": "Confiance, mental fort requis.",
+        "bonus": 7
+      },
+      {
+        "text": "Donner à un autre spécialiste",
+        "effect": "Décision rationnelle.",
+        "bonus": 8
+      },
+      {
+        "text": "Tirer en panenka",
+        "effect": "Audacieux, risque énorme.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s95",
+    "state": "losing",
+    "phase": "early",
+    "situation": "Vous prenez un 0-2 à la 25ème. Le banc est silencieux.",
+    "choices": [
+      {
+        "text": "Triple changement immédiat",
+        "effect": "Réaction violente, désorganise.",
+        "bonus": 7
+      },
+      {
+        "text": "Un seul changement ciblé",
+        "effect": "Stable, mais lent à corriger.",
+        "bonus": 5
+      },
+      {
+        "text": "Attendre la mi-temps",
+        "effect": "Risque le 0-3 entre-temps.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s96",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Score 0-1. L'adversaire joue le contre, vos défenseurs se font surprendre dans le dos.",
+    "choices": [
+      {
+        "text": "Faire descendre la ligne défensive",
+        "effect": "Coupe la profondeur.",
+        "bonus": 9
+      },
+      {
+        "text": "Faire monter le milieu défensif",
+        "effect": "Coupe l'origine du contre.",
+        "bonus": 8
+      },
+      {
+        "text": "Garder la ligne haute",
+        "effect": "Insiste sur ce qui ne marche pas.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s97",
+    "state": "losing",
+    "phase": "late",
+    "situation": "80ème, vous êtes menés 1-2. Votre gardien veut monter sur les coups-de-pied arrêtés offensifs.",
+    "choices": [
+      {
+        "text": "Lui donner le feu vert",
+        "effect": "Surnombre aérien.",
+        "bonus": 8
+      },
+      {
+        "text": "Le maintenir en retrait",
+        "effect": "Sécurité maximale.",
+        "bonus": 4
+      },
+      {
+        "text": "Uniquement sur les corners",
+        "effect": "Compromis bien dosé.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s98",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Vous êtes menés 0-1. Vos latéraux ne montent pas du tout, peur du contre.",
+    "choices": [
+      {
+        "text": "Ordre clair : montées simultanées",
+        "effect": "Largeur retrouvée.",
+        "bonus": 8
+      },
+      {
+        "text": "Faire monter un seul à la fois",
+        "effect": "Compromis classique.",
+        "bonus": 6
+      },
+      {
+        "text": "Compenser avec les ailiers axe",
+        "effect": "Resserre le jeu, manque de largeur.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s99",
+    "state": "losing",
+    "phase": "early",
+    "situation": "0-1 à la 20ème. Leur défense joue très haut, vos longs ballons passent dans le dos.",
+    "choices": [
+      {
+        "text": "Multiplier les longs ballons",
+        "effect": "Exploit la ligne haute.",
+        "bonus": 10
+      },
+      {
+        "text": "Construire courte pour les attirer",
+        "effect": "Patience tactique.",
+        "bonus": 6
+      },
+      {
+        "text": "Continuer le plan initial",
+        "effect": "Manque la faille évidente.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s100",
+    "state": "losing",
+    "phase": "late",
+    "situation": "Vous êtes menés 0-1 à la 90ème. Coup-franc à 35 mètres, position semi-tirable, votre gardien veut tirer.",
+    "choices": [
+      {
+        "text": "Lui donner le ballon",
+        "effect": "Spectaculaire, désespéré.",
+        "bonus": 5
+      },
+      {
+        "text": "Centre brossé classique",
+        "effect": "Plus probable.",
+        "bonus": 7
+      },
+      {
+        "text": "Combinaison à 3",
+        "effect": "Surprise risquée.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s101",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Score 0-1. Votre 10 vient de rater deux passes décisives évidentes. Il s'effondre mentalement.",
+    "choices": [
+      {
+        "text": "Le sortir rapidement",
+        "effect": "Le préserve et change la dynamique.",
+        "bonus": 7
+      },
+      {
+        "text": "L'encourager publiquement",
+        "effect": "Mental boost, pari.",
+        "bonus": 6
+      },
+      {
+        "text": "Le déplacer côté gauche",
+        "effect": "Change son angle.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s102",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Mené 0-1, l'arbitre vient de vous refuser un penalty évident. Vos joueurs sont furieux.",
+    "choices": [
+      {
+        "text": "Canaliser la rage en attaque",
+        "effect": "Utiliser l'énergie négative.",
+        "bonus": 10
+      },
+      {
+        "text": "Calmer le jeu pour ne pas exploser",
+        "effect": "Évite les fautes de frustration.",
+        "bonus": 5
+      },
+      {
+        "text": "Continuer les protestations",
+        "effect": "Distraction collective.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s103",
+    "state": "losing",
+    "phase": "late",
+    "situation": "70ème, score 0-2. Le match a l'air plié mais l'adversaire commence à reculer.",
+    "choices": [
+      {
+        "text": "All-in offensif total",
+        "effect": "Pari, tente le coup d'éclat.",
+        "bonus": 9
+      },
+      {
+        "text": "Accepter, faire jouer les jeunes",
+        "effect": "Préparer la suite.",
+        "bonus": 4
+      },
+      {
+        "text": "Garder le bloc équilibré",
+        "effect": "Manque de prise de risque.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s104",
+    "state": "losing",
+    "phase": "early",
+    "situation": "0-1 à la 15ème. Votre buteur boite légèrement après un contact.",
+    "choices": [
+      {
+        "text": "Le sortir immédiatement",
+        "effect": "Préserve l'effectif futur.",
+        "bonus": 6
+      },
+      {
+        "text": "Lui demander de continuer 10 min test",
+        "effect": "Compromis.",
+        "bonus": 7
+      },
+      {
+        "text": "Le maintenir absolument",
+        "effect": "Risque de blessure aggravée.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s105",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Score 0-1. Vous obtenez un avantage numérique : leur défenseur exclu.",
+    "choices": [
+      {
+        "text": "Passer en 4-2-4 offensif",
+        "effect": "Exploite à fond le surnombre.",
+        "bonus": 11
+      },
+      {
+        "text": "Renforcer le milieu pour dominer",
+        "effect": "Solide mais lent à concrétiser.",
+        "bonus": 7
+      },
+      {
+        "text": "Continuer le système",
+        "effect": "Manque l'évidence.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s106",
+    "state": "losing",
+    "phase": "late",
+    "situation": "85ème, 1-2. Coup-franc à 25 mètres pour vous, votre spécialiste a déjà donné une frappe sur transversale.",
+    "choices": [
+      {
+        "text": "Lui faire tirer encore",
+        "effect": "Confiance, statistique.",
+        "bonus": 8
+      },
+      {
+        "text": "Centre dans la surface",
+        "effect": "Plus collectif, plusieurs options.",
+        "bonus": 7
+      },
+      {
+        "text": "Combinaison à deux",
+        "effect": "Surprise, risque.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s107",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Vous êtes menés 0-2 mais leur défense paraît fragile sur les courses dans le dos.",
+    "choices": [
+      {
+        "text": "Faire entrer un attaquant rapide",
+        "effect": "Exploite la faille.",
+        "bonus": 10
+      },
+      {
+        "text": "Multiplier les longs ballons",
+        "effect": "Simple mais efficace.",
+        "bonus": 8
+      },
+      {
+        "text": "Insister sur la possession",
+        "effect": "Manque l'évidence.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s108",
+    "state": "losing",
+    "phase": "late",
+    "situation": "78ème, score 0-1. Le public commence à siffler vos joueurs.",
+    "choices": [
+      {
+        "text": "Faire entrer un joueur très populaire",
+        "effect": "Boost émotionnel.",
+        "bonus": 8
+      },
+      {
+        "text": "Recadrer mentalement les cadres",
+        "effect": "Stabilise.",
+        "bonus": 7
+      },
+      {
+        "text": "Continuer sans changement",
+        "effect": "Public encore plus fâché.",
+        "bonus": -1
+      }
+    ]
+  },
+  {
+    "id": "s109",
+    "state": "losing",
+    "phase": "early",
+    "situation": "0-1 dès la 8ème minute. Vos défenseurs ont commis 3 fautes individuelles déjà.",
+    "choices": [
+      {
+        "text": "Changement défensif immédiat",
+        "effect": "Stop l'hémorragie.",
+        "bonus": 8
+      },
+      {
+        "text": "Discours collectif depuis la touche",
+        "effect": "Recadrage verbal.",
+        "bonus": 6
+      },
+      {
+        "text": "Confiance, ils vont se remettre",
+        "effect": "Risque énorme.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s110",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Score 0-1. Leur 9 fait l'avant-centre parfait, votre central est largué.",
+    "choices": [
+      {
+        "text": "Aide systématique d'un milieu",
+        "effect": "Double couverture.",
+        "bonus": 9
+      },
+      {
+        "text": "Sortir votre central perdu",
+        "effect": "Solution radicale.",
+        "bonus": 7
+      },
+      {
+        "text": "Le laisser apprendre",
+        "effect": "Inacceptable en match important.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s111",
+    "state": "losing",
+    "phase": "late",
+    "situation": "Mené 0-1 à la 80ème. Vos joueurs courent partout sans cohérence collective.",
+    "choices": [
+      {
+        "text": "Pause-pression sur la touche",
+        "effect": "Réorganiser depuis le banc.",
+        "bonus": 7
+      },
+      {
+        "text": "Faire entrer un cadre calmant",
+        "effect": "Stabilise mentalement.",
+        "bonus": 8
+      },
+      {
+        "text": "Continuer le chaos offensif",
+        "effect": "Désorganisé.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s112",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Vous êtes menés 1-2. Votre buteur vient de marquer après 60 min de purgatoire.",
+    "choices": [
+      {
+        "text": "Le sur-solliciter immédiatement",
+        "effect": "Tente d'enchaîner.",
+        "bonus": 9
+      },
+      {
+        "text": "L'utiliser comme fixator",
+        "effect": "Crée pour les autres.",
+        "bonus": 7
+      },
+      {
+        "text": "Le préserver pour la fin",
+        "effect": "Le sort en pleine confiance.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s113",
+    "state": "losing",
+    "phase": "late",
+    "situation": "Vous êtes menés 0-1. Leur gardien commence à perdre du temps systématiquement.",
+    "choices": [
+      {
+        "text": "Demander l'arbitrage à l'arbitre",
+        "effect": "Met la pression sur l'officiel.",
+        "bonus": 7
+      },
+      {
+        "text": "Récupérer en pressing rapide",
+        "effect": "Couper le temps de jeu mort.",
+        "bonus": 8
+      },
+      {
+        "text": "Ne rien faire",
+        "effect": "Cadeau au temps qui passe.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s114",
+    "state": "losing",
+    "phase": "early",
+    "situation": "0-2 à la 30ème. L'équipe est sonnée, le banc se demande si on peut revenir.",
+    "choices": [
+      {
+        "text": "Discours de mi-temps anticipé verbal",
+        "effect": "Lâche tout pour secouer.",
+        "bonus": 7
+      },
+      {
+        "text": "Triple changement",
+        "effect": "Énergie nouvelle.",
+        "bonus": 8
+      },
+      {
+        "text": "Reculer pour limiter la casse",
+        "effect": "Acceptation de la défaite.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s115",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Mené 0-1. Coup-franc dans une position parfaite pour votre meilleur tireur.",
+    "choices": [
+      {
+        "text": "Tir direct enroulé",
+        "effect": "Spécialité, but probable.",
+        "bonus": 10
+      },
+      {
+        "text": "Centre à un grand pic",
+        "effect": "Bon plan B.",
+        "bonus": 7
+      },
+      {
+        "text": "Combinaison à trois",
+        "effect": "Surprise.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s116",
+    "state": "losing",
+    "phase": "late",
+    "situation": "82ème, vous êtes menés 0-1. Leur 6 fait beaucoup de fautes intelligentes pour casser le rythme.",
+    "choices": [
+      {
+        "text": "Cibler son côté pour le pousser à la faute",
+        "effect": "Le faire exclure peut-être.",
+        "bonus": 9
+      },
+      {
+        "text": "Lui demander à l'arbitre",
+        "effect": "Met l'arbitre en alerte.",
+        "bonus": 7
+      },
+      {
+        "text": "Subir et continuer",
+        "effect": "Acceptation néfaste.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s117",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Vous êtes menés 1-2. Le terrain bordélique et l'arbitrage chaotique avantagent l'équipe basse.",
+    "choices": [
+      {
+        "text": "Simplifier au maximum le jeu",
+        "effect": "S'adapte au chaos.",
+        "bonus": 8
+      },
+      {
+        "text": "Continuer la possession technique",
+        "effect": "Inadapté aux conditions.",
+        "bonus": 3
+      },
+      {
+        "text": "Jouer comme eux, casser le rythme",
+        "effect": "Risque de se faire enfumer.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s118",
+    "state": "losing",
+    "phase": "late",
+    "situation": "73ème, 0-1. Le public est en feu derrière vous. Énergie incroyable.",
+    "choices": [
+      {
+        "text": "Surcharger l'attaque",
+        "effect": "Utiliser l'élan, défense exposée.",
+        "bonus": 9
+      },
+      {
+        "text": "Garder l'équilibre",
+        "effect": "Solide mais sans étincelle.",
+        "bonus": 5
+      },
+      {
+        "text": "Demander de la patience",
+        "effect": "Casse l'élan du stade.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s119",
+    "state": "losing",
+    "phase": "early",
+    "situation": "0-1 à la 22ème. Leur défense est très axiale, vos ailes sont vides mais utilisables.",
+    "choices": [
+      {
+        "text": "Demander une largeur extrême",
+        "effect": "Étire la défense.",
+        "bonus": 9
+      },
+      {
+        "text": "Construire dans l'axe",
+        "effect": "Affronte leur force.",
+        "bonus": 3
+      },
+      {
+        "text": "Centres lobés systématiques",
+        "effect": "Standard mais prévisible.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s120",
+    "state": "losing",
+    "phase": "mid",
+    "situation": "Mi-temps de 0-2. Vos cadres veulent absolument vous parler en privé.",
+    "choices": [
+      {
+        "text": "Les écouter, ils ont raison",
+        "effect": "Démarche collégiale.",
+        "bonus": 8
+      },
+      {
+        "text": "Imposer votre plan tactique",
+        "effect": "Affirmer l'autorité.",
+        "bonus": 4
+      },
+      {
+        "text": "Crier sur tout le monde",
+        "effect": "Casse le moral encore plus.",
+        "bonus": -5
+      }
+    ]
+  },
+  {
+    "id": "s121",
+    "state": "losing",
+    "phase": "late",
+    "situation": "88ème, 1-2. Vous avez encore un changement à faire et trois options.",
+    "choices": [
+      {
+        "text": "Attaquant supplémentaire",
+        "effect": "All-in offensif.",
+        "bonus": 9
+      },
+      {
+        "text": "Milieu créatif",
+        "effect": "Cherche la passe décisive.",
+        "bonus": 7
+      },
+      {
+        "text": "Latéral offensif",
+        "effect": "Largeur supplémentaire.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s122",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre 9 et leur défenseur central s'accrochent en zone neutre. Aucun blessé mais tension.",
+    "choices": [
+      {
+        "text": "Le calmer immédiatement",
+        "effect": "Évite l'expulsion.",
+        "bonus": 6
+      },
+      {
+        "text": "Continuer normalement",
+        "effect": "Neutre.",
+        "bonus": 4
+      },
+      {
+        "text": "L'encourager à le déstabiliser",
+        "effect": "Pousse au feu.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s123",
+    "state": "any",
+    "phase": "any",
+    "situation": "L'arbitre central commence à fatiguer visiblement. Ses décisions sont moins nettes.",
+    "choices": [
+      {
+        "text": "Pousser au pressing pour profiter",
+        "effect": "Pari sur l'aveuglement.",
+        "bonus": 8
+      },
+      {
+        "text": "Demander des protections explicites",
+        "effect": "Diplomate.",
+        "bonus": 6
+      },
+      {
+        "text": "Jeu propre pour ne pas attirer l'attention",
+        "effect": "Sécurité.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s124",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre milieu défensif court 50% de plus que les autres. Il va péter avant la fin.",
+    "choices": [
+      {
+        "text": "Le sortir préventivement",
+        "effect": "Préserve mais perd un cadre.",
+        "bonus": 8
+      },
+      {
+        "text": "Redistribuer le travail au milieu",
+        "effect": "Solidarité collective.",
+        "bonus": 7
+      },
+      {
+        "text": "Le laisser jusqu'à l'extinction",
+        "effect": "Risque de blessure.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s125",
+    "state": "any",
+    "phase": "any",
+    "situation": "Un orage commence à tomber. Le jeu devient compliqué pour les deux équipes.",
+    "choices": [
+      {
+        "text": "Jeu long simplifié",
+        "effect": "Adapté aux conditions.",
+        "bonus": 8
+      },
+      {
+        "text": "Tenter de garder le jeu de passes",
+        "effect": "Risque énorme.",
+        "bonus": -2
+      },
+      {
+        "text": "Réduire le tempo et conserver",
+        "effect": "Prudent.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s126",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre arrière droit signale qu'il a un coup dans le dos. Il dit pouvoir continuer.",
+    "choices": [
+      {
+        "text": "Le sortir maintenant",
+        "effect": "Préserve.",
+        "bonus": 7
+      },
+      {
+        "text": "Le déplacer dans une zone moins exposée",
+        "effect": "Compromis.",
+        "bonus": 6
+      },
+      {
+        "text": "Le maintenir absolument",
+        "effect": "Risque énorme.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s127",
+    "state": "any",
+    "phase": "any",
+    "situation": "L'adversaire vient de faire un triple changement défensif. Ils ferment clairement les écoutilles.",
+    "choices": [
+      {
+        "text": "Faire entrer un attaquant en plus",
+        "effect": "Force le verrou.",
+        "bonus": 8
+      },
+      {
+        "text": "Multiplier les centres",
+        "effect": "Mécanique standard.",
+        "bonus": 6
+      },
+      {
+        "text": "Continuer le jeu lent",
+        "effect": "Tombe dans leur piège.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s128",
+    "state": "any",
+    "phase": "any",
+    "situation": "Coup-franc indirect dans la surface après un retour main au gardien. Tactique à choisir.",
+    "choices": [
+      {
+        "text": "Frappe directe au-dessus du mur",
+        "effect": "Variante audacieuse.",
+        "bonus": 9
+      },
+      {
+        "text": "Combinaison rapide à deux",
+        "effect": "Standard.",
+        "bonus": 6
+      },
+      {
+        "text": "Centre fort dans la mêlée",
+        "effect": "Loterie.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s129",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre gardien fait un grand match. Tout passe par lui.",
+    "choices": [
+      {
+        "text": "L'utiliser en relance courte",
+        "effect": "Exploite son aisance.",
+        "bonus": 8
+      },
+      {
+        "text": "Le laisser dégager long",
+        "effect": "Sécurité.",
+        "bonus": 5
+      },
+      {
+        "text": "Ne rien changer",
+        "effect": "Manque l'opportunité.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s130",
+    "state": "any",
+    "phase": "any",
+    "situation": "L'ambiance devient tendue avec leurs joueurs. Plusieurs altercations.",
+    "choices": [
+      {
+        "text": "Demander aux capitaines de se calmer",
+        "effect": "Diplomatie.",
+        "bonus": 7
+      },
+      {
+        "text": "Profiter pour les déstabiliser",
+        "effect": "Pari psychologique.",
+        "bonus": 6
+      },
+      {
+        "text": "Tenir des consignes provoquantes",
+        "effect": "Risque de bagarre.",
+        "bonus": -4
+      }
+    ]
+  },
+  {
+    "id": "s131",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre 10 reçoit une passe parfaite en pleine surface. Mais il est entouré de 3 défenseurs.",
+    "choices": [
+      {
+        "text": "Décaler immédiatement à l'aile",
+        "effect": "Sort du piège.",
+        "bonus": 9
+      },
+      {
+        "text": "Tirer dans la fenêtre étroite",
+        "effect": "Tente le coup de génie.",
+        "bonus": 7
+      },
+      {
+        "text": "Conserver et attendre du soutien",
+        "effect": "Risque de perdre la balle.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s132",
+    "state": "any",
+    "phase": "any",
+    "situation": "L'arbitre vient de faire un mauvais geste : il a accordé un coup-franc à eux alors qu'il n'y a rien.",
+    "choices": [
+      {
+        "text": "Récupérer fort sur le coup-franc",
+        "effect": "Effacer l'injustice.",
+        "bonus": 7
+      },
+      {
+        "text": "Protester depuis le banc",
+        "effect": "Risque d'avertissement.",
+        "bonus": -2
+      },
+      {
+        "text": "Demander de la concentration",
+        "effect": "Passer à autre chose.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s133",
+    "state": "any",
+    "phase": "any",
+    "situation": "Vous voyez clairement que votre adversaire prépare une combinaison sur coup-franc. Vos joueurs n'ont rien vu.",
+    "choices": [
+      {
+        "text": "Crier les positions précises",
+        "effect": "Anticiper la combinaison.",
+        "bonus": 9
+      },
+      {
+        "text": "Compter sur le marquage individuel",
+        "effect": "Standard.",
+        "bonus": 5
+      },
+      {
+        "text": "Faire entrer un défenseur frais",
+        "effect": "Renforcement préventif.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s134",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre meilleur dribbleur n'a pas touché un ballon depuis 10 minutes. Les passes l'évitent.",
+    "choices": [
+      {
+        "text": "L'envoyer chercher la balle",
+        "effect": "Force les coéquipiers à le voir.",
+        "bonus": 7
+      },
+      {
+        "text": "Le décaler côté opposé",
+        "effect": "Change son angle de jeu.",
+        "bonus": 8
+      },
+      {
+        "text": "Le sortir, il est isolé",
+        "effect": "Solution radicale.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s135",
+    "state": "any",
+    "phase": "any",
+    "situation": "Le terrain à des dégradations sur la moitié. Le ballon rebondit anormalement.",
+    "choices": [
+      {
+        "text": "Adapter : jeu au sol uniquement sur l'autre moitié",
+        "effect": "Astucieux.",
+        "bonus": 8
+      },
+      {
+        "text": "Jeu long pour éviter la zone",
+        "effect": "Simple.",
+        "bonus": 7
+      },
+      {
+        "text": "Continuer normalement",
+        "effect": "Risque techniquement.",
+        "bonus": 2
+      }
+    ]
+  },
+  {
+    "id": "s136",
+    "state": "any",
+    "phase": "any",
+    "situation": "Un de vos jeunes entre en jeu et veut tout faire seul, il prend des risques permanents.",
+    "choices": [
+      {
+        "text": "Le recadrer depuis la touche",
+        "effect": "Cadrage rapide.",
+        "bonus": 7
+      },
+      {
+        "text": "Le laisser exprimer son talent",
+        "effect": "Confiance.",
+        "bonus": 5
+      },
+      {
+        "text": "Le ressortir immédiatement",
+        "effect": "Démotivant.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s137",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre adversaire encaisse beaucoup de fautes mais l'arbitre ferme les yeux.",
+    "choices": [
+      {
+        "text": "Jouer encore plus dur",
+        "effect": "Surf sur l'arbitrage.",
+        "bonus": 7
+      },
+      {
+        "text": "Demander la protection arbitrale",
+        "effect": "Diplomate.",
+        "bonus": 5
+      },
+      {
+        "text": "Continuer le jeu propre",
+        "effect": "Inégal au combat.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s138",
+    "state": "any",
+    "phase": "any",
+    "situation": "Vos défenseurs centraux ont marqué 0 buts en 15 matchs malgré les corners.",
+    "choices": [
+      {
+        "text": "Les remonter sur tous les corners",
+        "effect": "Surnombre aérien.",
+        "bonus": 8
+      },
+      {
+        "text": "Schéma de bloc avec écran",
+        "effect": "Astucieux tactiquement.",
+        "bonus": 9
+      },
+      {
+        "text": "Garder le standard",
+        "effect": "Inefficace prouvé.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s139",
+    "state": "any",
+    "phase": "any",
+    "situation": "Coup-franc latéral, 25 mètres du but. Centre standard ou frappe directe ?",
+    "choices": [
+      {
+        "text": "Centre brossé au second poteau",
+        "effect": "Plan classique solide.",
+        "bonus": 7
+      },
+      {
+        "text": "Frappe directe sur le premier",
+        "effect": "Surprise mais difficile.",
+        "bonus": 8
+      },
+      {
+        "text": "Centre en retrait court",
+        "effect": "Construction.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s140",
+    "state": "any",
+    "phase": "any",
+    "situation": "Leur entraîneur vient de remplacer un attaquant par un défenseur central.",
+    "choices": [
+      {
+        "text": "Avancer le bloc immédiatement",
+        "effect": "Profiter du repli adverse.",
+        "bonus": 9
+      },
+      {
+        "text": "Conserver le système actuel",
+        "effect": "Manque la fenêtre.",
+        "bonus": 4
+      },
+      {
+        "text": "Lancer une attaque rapide",
+        "effect": "Frappe pendant la transition.",
+        "bonus": 8
+      }
+    ]
+  },
+  {
+    "id": "s141",
+    "state": "any",
+    "phase": "any",
+    "situation": "Un de vos joueurs fait un geste obscène à un supporter adverse. L'arbitre n'a pas vu.",
+    "choices": [
+      {
+        "text": "Le sortir avant la sanction",
+        "effect": "Préventif.",
+        "bonus": 7
+      },
+      {
+        "text": "Le recadrer immédiatement",
+        "effect": "Évite la suite.",
+        "bonus": 8
+      },
+      {
+        "text": "Ne rien faire",
+        "effect": "Risque de carton rouge si l'arbitre le voit.",
+        "bonus": -3
+      }
+    ]
+  },
+  {
+    "id": "s142",
+    "state": "any",
+    "phase": "any",
+    "situation": "L'éclairage du stade vacille. Le match s'arrête 5 minutes.",
+    "choices": [
+      {
+        "text": "Profiter pour donner des consignes claires",
+        "effect": "Réorganise pendant la pause.",
+        "bonus": 8
+      },
+      {
+        "text": "Laisser les joueurs respirer",
+        "effect": "Récupération mentale.",
+        "bonus": 5
+      },
+      {
+        "text": "Crier sur les officiels",
+        "effect": "Inutile et énervant.",
+        "bonus": -2
+      }
+    ]
+  },
+  {
+    "id": "s143",
+    "state": "any",
+    "phase": "any",
+    "situation": "Coup-franc à 18 mètres pour vous. Votre tireur veut frapper, votre buteur veut un centre.",
+    "choices": [
+      {
+        "text": "Frappe directe",
+        "effect": "Spécialité du tireur.",
+        "bonus": 8
+      },
+      {
+        "text": "Centre dans la surface",
+        "effect": "Compromis.",
+        "bonus": 6
+      },
+      {
+        "text": "Combinaison à 3",
+        "effect": "Audacieux.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s144",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre arrière gauche est sur deux tâches : marquer leur ailier ET monter en attaque. Il fait moins bien les deux.",
+    "choices": [
+      {
+        "text": "Sortir avec un milieu pour le soulager",
+        "effect": "Spécialisation.",
+        "bonus": 8
+      },
+      {
+        "text": "Le concentrer sur la défense",
+        "effect": "Choisit la sécurité.",
+        "bonus": 6
+      },
+      {
+        "text": "Le concentrer sur l'attaque",
+        "effect": "Choisit le danger.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s145",
+    "state": "any",
+    "phase": "any",
+    "situation": "Un fan envahit le terrain pour serrer un de vos joueurs. Arrêt du jeu.",
+    "choices": [
+      {
+        "text": "Garder les joueurs concentrés",
+        "effect": "Évite la déconcentration.",
+        "bonus": 7
+      },
+      {
+        "text": "Plaisanter avec eux",
+        "effect": "Détend, mais risque.",
+        "bonus": 3
+      },
+      {
+        "text": "Profiter pour repenser la tactique",
+        "effect": "Utiliser le temps.",
+        "bonus": 8
+      }
+    ]
+  },
+  {
+    "id": "s146",
+    "state": "any",
+    "phase": "any",
+    "situation": "L'arbitre central vient de prendre une mauvaise position et il a manqué une faute claire.",
+    "choices": [
+      {
+        "text": "Récupérer fort sur la séquence",
+        "effect": "Effacer l'injustice.",
+        "bonus": 7
+      },
+      {
+        "text": "Protester de la touche",
+        "effect": "Énerve l'arbitre.",
+        "bonus": -2
+      },
+      {
+        "text": "Demander une rencontre à la mi-temps",
+        "effect": "Diplomatique.",
+        "bonus": 5
+      }
+    ]
+  },
+  {
+    "id": "s147",
+    "state": "any",
+    "phase": "any",
+    "situation": "Vos deux ailiers permutent constamment de côté pour brouiller leur défense.",
+    "choices": [
+      {
+        "text": "Encourager les permutations",
+        "effect": "Déstabilise l'adversaire.",
+        "bonus": 8
+      },
+      {
+        "text": "Demander des rôles fixes",
+        "effect": "Stabilité, mais lisible.",
+        "bonus": 5
+      },
+      {
+        "text": "Ajouter une 3e zone de permutation",
+        "effect": "Trop chaotique.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s148",
+    "state": "any",
+    "phase": "any",
+    "situation": "Leur 6 et leur 8 sont en compétition pour récupérer le ballon. Confusion dans leur milieu.",
+    "choices": [
+      {
+        "text": "Cibler leur axe avec un milieu offensif",
+        "effect": "Exploite le doublon.",
+        "bonus": 9
+      },
+      {
+        "text": "Conserver la balle pour les fatiguer",
+        "effect": "Stratégie longue.",
+        "bonus": 7
+      },
+      {
+        "text": "Jeu sur les côtés",
+        "effect": "N'exploite pas le doublon.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s149",
+    "state": "any",
+    "phase": "any",
+    "situation": "Vous menez largement à la mi-temps d'un match facile, mais vous voulez aussi tester de nouvelles combinaisons.",
+    "choices": [
+      {
+        "text": "Tester un nouveau schéma tactique",
+        "effect": "Apprentissage.",
+        "bonus": 7
+      },
+      {
+        "text": "Maintenir le système qui marche",
+        "effect": "Sécurité.",
+        "bonus": 6
+      },
+      {
+        "text": "Faire jouer les jeunes intégralement",
+        "effect": "Apprentissage pour la suite.",
+        "bonus": 8
+      }
+    ]
+  },
+  {
+    "id": "s150",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre buteur attitré est marqué à deux par leur défense. Il est complètement neutralisé.",
+    "choices": [
+      {
+        "text": "Le déplacer côté pour fuir le marquage",
+        "effect": "Crée de l'espace.",
+        "bonus": 9
+      },
+      {
+        "text": "Le sortir pour un attaquant moins marqué",
+        "effect": "Solution radicale.",
+        "bonus": 6
+      },
+      {
+        "text": "L'utiliser comme leurre constant",
+        "effect": "Crée pour les autres.",
+        "bonus": 8
+      }
+    ]
+  },
+  {
+    "id": "s151",
+    "state": "any",
+    "phase": "any",
+    "situation": "Le ramasseur de balles est très lent sur les remises. Il en fait deux fois plus pour vous.",
+    "choices": [
+      {
+        "text": "Demander à l'arbitre une rectification",
+        "effect": "Diplomatique.",
+        "bonus": 6
+      },
+      {
+        "text": "Faire monter vos joueurs pour activer",
+        "effect": "Solution active.",
+        "bonus": 7
+      },
+      {
+        "text": "Subir, on ne peut rien",
+        "effect": "Acceptation.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s152",
+    "state": "any",
+    "phase": "any",
+    "situation": "Vous changez votre formation tactique en cours de match, mais 2 joueurs n'ont pas compris la consigne.",
+    "choices": [
+      {
+        "text": "Pause-discours pour clarifier",
+        "effect": "Clarté.",
+        "bonus": 7
+      },
+      {
+        "text": "Crier les positions individuelles",
+        "effect": "Rapide mais bruyant.",
+        "bonus": 5
+      },
+      {
+        "text": "Sortir un des deux pour repartir clair",
+        "effect": "Solution radicale.",
+        "bonus": 6
+      }
+    ]
+  },
+  {
+    "id": "s153",
+    "state": "any",
+    "phase": "any",
+    "situation": "Coup-franc défensif à 22 mètres. Leur tireur a déjà trompé votre gardien sur un match précédent.",
+    "choices": [
+      {
+        "text": "Mur à 5 + gardien sur l'angle ouvert",
+        "effect": "Maximum de présence.",
+        "bonus": 9
+      },
+      {
+        "text": "Mur à 4 classique",
+        "effect": "Standard.",
+        "bonus": 6
+      },
+      {
+        "text": "Marquage rapproché sans mur",
+        "effect": "Surprise.",
+        "bonus": 4
+      }
+    ]
+  },
+  {
+    "id": "s154",
+    "state": "any",
+    "phase": "any",
+    "situation": "Votre 10 sort une frappe somptueuse dans la lucarne. Mais c'est sa première touche depuis 20 minutes.",
+    "choices": [
+      {
+        "text": "Le sur-solliciter immédiatement",
+        "effect": "Profite de la confiance.",
+        "bonus": 8
+      },
+      {
+        "text": "Continuer normalement",
+        "effect": "Neutre.",
+        "bonus": 4
+      },
+      {
+        "text": "Lui donner les coups-de-pied arrêtés",
+        "effect": "Confiance.",
+        "bonus": 7
+      }
+    ]
+  },
+  {
+    "id": "s155",
+    "state": "any",
+    "phase": "any",
+    "situation": "Leur ailier vient de prendre un jaune pour simulation. Il marche sur des œufs.",
+    "choices": [
+      {
+        "text": "Cibler son côté pour le pousser à la faute",
+        "effect": "Tente l'expulsion.",
+        "bonus": 9
+      },
+      {
+        "text": "Le laisser tranquille",
+        "effect": "Neutre.",
+        "bonus": 4
+      },
+      {
+        "text": "Garder le système",
+        "effect": "Manque l'opportunité.",
+        "bonus": 3
+      }
+    ]
+  },
+  {
+    "id": "s156",
+    "state": "any",
+    "phase": "any",
+    "situation": "Vous obtenez un penalty contestable. Le VAR (ou l'arbitre) vérifie. Vos joueurs s'impatientent.",
+    "choices": [
+      {
+        "text": "Calmer les joueurs, attendre",
+        "effect": "Patience nécessaire.",
+        "bonus": 7
+      },
+      {
+        "text": "Choisir déjà le tireur de penalty",
+        "effect": "Préparation rapide.",
+        "bonus": 8
+      },
+      {
+        "text": "Protester pour faire pression",
+        "effect": "Inutile et risqué.",
+        "bonus": -2
+      }
+    ]
+  }
+]
